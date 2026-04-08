@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consumo ViaCEP - AvançaTech</title>
+    <link rel="shortcut icon" href="/img/logo_Slide_API.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <form id="container">
+            <div class="input-group">
+                <label for="cep">CEP</label>
+                <input type="text" id="cep" maxlength="8" placeholder="00000000" autofocus>
+            </div>
+            <div class="input-group">
+                <label for="logradouro">Rua</label>
+                <input type="text" id="logradouro" disabled>
+            </div>
+            <div class="input-group">
+                <label for="bairro">Bairro</label>
+                <input type="text" id="bairro" disabled>
+            </div>
+            <div class="input-group">
+                <label for="cidade">Cidade</label>
+                <input type="text" id="cidade" disabled>
+            </div>
+            <div class="input-group">
+                <label for="uf">Estado (UF)</label>
+                <input type="text" id="uf" disabled>
+            </div>
+            <p id="message"></p>
+            <!-- Coloca  dois botões -->
+            <div class="grid">
+                <button type="button" id="btnBuscar">Buscar</button>
+                <button type="button" id="btnLimpar">Limpar</button>
+            </div>
+        </form>
+    </div>
+</body>
+<script src="./js/script.js"></script>
+
+</html>

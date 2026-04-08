@@ -1,0 +1,89 @@
+:root {
+    --primary-color: #4a90e2;
+    --bg-color: #f4f7f9;
+    --text-color: #333;
+    --disabled-bg: #e9ecef;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 450px;
+    transition: transform 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+h2 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+}
+
+.input-group {
+    margin-bottom: 1.2rem;
+}
+
+label {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+    color: #666;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box;
+    transition: all 0.3s border-color;
+    font-size: 1rem;
+}
+
+/* Efeito no input liberado */
+input:not(:disabled):focus {
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 8px rgba(74, 144, 226, 0.3);
+}
+
+/* Estilo para inputs bloqueados */
+input:disabled {
+    background-color: var(--disabled-bg);
+    cursor: not-allowed;
+    color: #888;
+    border-color: #eee;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+#message {
+    font-size: 0.85rem;
+    text-align: center;
+    margin-top: 10px;
+    min-height: 1.2em;
+}
+
+.error { color: #e74c3c; }
+.loading { color: var(--primary-color); font-style: italic; }
